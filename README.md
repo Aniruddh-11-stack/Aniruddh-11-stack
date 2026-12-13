@@ -26,11 +26,11 @@ B.Tech in Artificial Intelligence from NMIMS.
 ### Recently active
 
 <!--START_SECTION:recent-->
-- [CV-JD-Mapping-System-](https://github.com/Aniruddh-11-stack/CV-JD-Mapping-System-) <sub>Python · updated Dec 2026</sub>
 - [fois-dashboard-](https://github.com/Aniruddh-11-stack/fois-dashboard-) <sub>Python · updated Dec 2026</sub>
-- [LangChain-Bootcamp](https://github.com/Aniruddh-11-stack/LangChain-Bootcamp): LangChain & LangGraph bootcamp notebooks — from prompt engineering to advanced AI agents <sub>Jupyter Notebook · updated Nov 2026</sub>
+- [Uber-Trip-Analysis-](https://github.com/Aniruddh-11-stack/Uber-Trip-Analysis-) <sub>Python · updated Dec 2026</sub>
+- [LangChain-Bootcamp](https://github.com/Aniruddh-11-stack/LangChain-Bootcamp): LangChain & LangGraph bootcamp notebooks — from prompt engineering to advanced AI agents <sub>Jupyter Notebook · updated Dec 2026</sub>
+- [CV-JD-Mapping-System-](https://github.com/Aniruddh-11-stack/CV-JD-Mapping-System-) <sub>Python · updated Dec 2026</sub>
 - [agent_in_cement](https://github.com/Aniruddh-11-stack/agent_in_cement) <sub>updated Nov 2026</sub>
-- [sbisec-option-calculator](https://github.com/Aniruddh-11-stack/sbisec-option-calculator) <sub>updated Nov 2026</sub>
 <!--END_SECTION:recent-->
 
 ### Stack
